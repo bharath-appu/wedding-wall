@@ -39,7 +39,7 @@ Then open <http://localhost:8080>. On the wall:
 - move the pointer to the **left or right edge** to drift
 - **hover a photograph** to preview its series; if it has several frames, sweep across it to scrub
 - **click a photograph** to open it
-- press the **Auto** pill above the dot grid to let the wall drift by itself
+- the wall drifts by itself when the page opens; press the **Auto** pill above the dot grid to stop or restart it
 - drag the **dot grid** in the bottom-right corner to jump around the wall
 - press **Escape** or click the close circle to leave the lightbox
 

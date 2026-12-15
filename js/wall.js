@@ -273,7 +273,7 @@
 
   const drift = { x: -12, y: -5 };
   const autoDir = { x: -0.93, y: -0.37 };
-  let auto = false;
+  let auto = !reduced;
   let autoBlend = 0;
 
   function steerCurve(value) {
@@ -842,8 +842,8 @@
     if (hint) hint.classList.add("dismissed");
   }
 
-  function setAuto(next) {
-    auto = !!next;
+  function setAuto(next, options = {}) {
+    auto = !!next && !reduced;
     if (!autoBtn) return;
     autoBtn.classList.toggle("is-on", auto);
     autoBtn.setAttribute("aria-pressed", auto ? "true" : "false");
@@ -852,12 +852,15 @@
       : "Let the wall drift by itself";
     autoBtn.setAttribute("aria-label", label);
     autoBtn.title = label;
-    if (auto) dismissHint();
+    if (auto && !options.quiet) dismissHint();
   }
 
   if (autoBtn) {
     autoBtn.addEventListener("click", () => setAuto(!auto));
   }
+
+  /* The wall drifts on its own from the first visit; the pill turns it off. */
+  setAuto(auto, { quiet: true });
 
   wall.addEventListener(
     "pointermove",
