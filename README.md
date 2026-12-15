@@ -4,7 +4,10 @@ A two-page wedding site built around a draggable, scrolling **depth wall** of ph
 
 Everything is plain HTML, CSS and JavaScript. There is no build step and no dependencies to install.
 
-**Live site:** https://bharath-appu.github.io/wedding-wall/
+**Live sites:**
+
+- Vercel — https://wedding-wall-psi.vercel.app
+- GitHub Pages — https://bharath-appu.github.io/wedding-wall/
 
 ```
 index.html          the depth wall (home)

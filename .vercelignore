@@ -1,0 +1,9 @@
+# Never upload full-size camera originals to the deployment.
+# The site only uses the optimized copies in assets/photos/web/.
+/assets/photos/balls/
+
+# Local tooling
+.git/
+.vercel/
+node_modules/
+*.log
