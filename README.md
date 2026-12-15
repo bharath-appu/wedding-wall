@@ -6,7 +6,7 @@ Everything is plain HTML, CSS and JavaScript. There is no build step and no depe
 
 **Live sites:**
 
-- Vercel — https://wedding-wall-psi.vercel.app
+- Vercel — https://bwedsk.vercel.app
 - GitHub Pages — https://bharath-appu.github.io/wedding-wall/
 
 ```
