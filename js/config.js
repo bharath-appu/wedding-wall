@@ -601,6 +601,86 @@ window.WEDDING = {
       ]
     },
     {
+      "id": "2g8a0505",
+      "chapter": "after",
+      "title": "Something Sweet",
+      "type": "Celebration",
+      "place": "Bala & Keerthana",
+      "wide": false,
+      "frames": [
+        {
+          "src": "assets/photos/web/2g8a0505.jpg",
+          "label": "Something Sweet",
+          "alt": "Something Sweet — Bala & Keerthana wedding photograph",
+          "caption": "A little sweetness before the party."
+        }
+      ]
+    },
+    {
+      "id": "2g8a0506",
+      "chapter": "after",
+      "title": "The First Cut",
+      "type": "Celebration",
+      "place": "Bala & Keerthana",
+      "wide": true,
+      "frames": [
+        {
+          "src": "assets/photos/web/2g8a0506.jpg",
+          "label": "The First Cut",
+          "alt": "The First Cut — Bala & Keerthana wedding photograph",
+          "caption": "The first cut, surrounded by everyone."
+        }
+      ]
+    },
+    {
+      "id": "2g8a0510",
+      "chapter": "after",
+      "title": "A Sweet Moment",
+      "type": "Celebration",
+      "place": "Bala & Keerthana",
+      "wide": true,
+      "frames": [
+        {
+          "src": "assets/photos/web/2g8a0510.jpg",
+          "label": "A Sweet Moment",
+          "alt": "A Sweet Moment — Bala & Keerthana wedding photograph",
+          "caption": "The first bite."
+        }
+      ]
+    },
+    {
+      "id": "2g8a0513",
+      "chapter": "after",
+      "title": "The Whole Crew",
+      "type": "Celebration",
+      "place": "Bala & Keerthana",
+      "wide": true,
+      "frames": [
+        {
+          "src": "assets/photos/web/2g8a0513.jpg",
+          "label": "The Whole Crew",
+          "alt": "The Whole Crew — Bala & Keerthana wedding photograph",
+          "caption": "The whole crew, together."
+        }
+      ]
+    },
+    {
+      "id": "2g8a0516",
+      "chapter": "after",
+      "title": "One More",
+      "type": "Celebration",
+      "place": "Bala & Keerthana",
+      "wide": true,
+      "frames": [
+        {
+          "src": "assets/photos/web/2g8a0516.jpg",
+          "label": "One More",
+          "alt": "One More — Bala & Keerthana wedding photograph",
+          "caption": "One more, for the album."
+        }
+      ]
+    },
+    {
       "id": "ngkp3657",
       "chapter": "after",
       "title": "Afterglow",
