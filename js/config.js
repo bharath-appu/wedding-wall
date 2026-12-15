@@ -606,7 +606,7 @@ window.WEDDING = {
       "title": "Something Sweet",
       "type": "Celebration",
       "place": "Bala & Keerthana",
-      "wide": false,
+      "wide": true,
       "frames": [
         {
           "src": "assets/photos/web/2g8a0505.jpg",
